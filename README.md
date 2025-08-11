@@ -1,2 +1,1 @@
-# Pendaftaran-Siswa-Menggunakan-Metode-SAW
-Sebagai Pembelajaran
+# Welcome to your ams project
